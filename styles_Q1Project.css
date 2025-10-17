@@ -1,0 +1,89 @@
+body {
+	background-image: url(https://i.pinimg.com/1200x/ce/c7/aa/cec7aace1673d21d12f7555f3a3e13f0.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-color: #0b1236;
+	background-attachment: scroll;
+	font-family: monospace;
+	color: black;
+	padding: 20px;
+    backdrop-filter: blur(2px);
+	}
+
+form { background-color: #353a44;
+      padding: 30px;
+      border-radius: 12px;
+      width: 500px;
+      margin: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      color: white;
+  	}
+
+input[type="text"],
+    input[type="email"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+.column {
+  float: left;
+  width: 33.33%;
+  text-align: center;
+}
+
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+    #main-header {
+        text-align: center;
+        border: 15px solid lightskyblue;
+        background-color: lightskyblue;
+        border-radius: 15px;
+        color: steelblue;
+    }
+
+    #mini-header {
+        text-align: center;
+        border: 15px solid floralwhite;
+        background-color: floralwhite;
+        border-radius: 15px;
+        font-size: 18px;"
+        opacity: 0.8;
+    }
+
+
+    #image-left {
+        float: left;
+        width: 200px;
+        height: 200px;
+        border-radius: 15px;
+        padding: 60px;
+    }
+
+
+    #p {
+        border: 15px solid lightseagreen;
+        background-color: lightseagreen;
+        border-radius: 15px;
+        font-size: 18px;"
+        opacity: 0.8;
+        font-family: monospace;
+    }
+
+    #h2 {
+        text-align: center;
+        border: 15px solid lightskyblue;
+        background-color: lightskyblue;
+        border-radius: 15px;
+        color: steelblue;
+
+
